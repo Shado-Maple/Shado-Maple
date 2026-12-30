@@ -1,4 +1,4 @@
-<a href="https://ascii-portfolio-alpha.vercel.app"><img src="./maple.svg" width="100%" alt="Adrian · Shado-Maple · Creative developer — visit my portfolio"></a>
+<a href="https://ascii-portfolio-alpha.vercel.app/"><img src="./riverside.gif" width="100%" alt="A quiet moment by the river at dusk — open Adrian’s portfolio"></a>
 
 I’m **Adrian**. I build music tools for the web and AI apps for Android. I like making a screen feel like an instrument you can play.
 
@@ -10,7 +10,8 @@ Draw an 8-bit tune, export a WAV, or share the whole song in a single link. Buil
 **[Maple AI Chat](https://github.com/Shado-Maple/maple-ai-chat)** · Android / Java  
 Ask several AI models the same question in parallel and combine their drafts into one answer.
 
-**[ASCII Portfolio](https://github.com/Shado-Maple/ascii-portfolio)** · [Visit the site](https://ascii-portfolio-alpha.vercel.app)  
-Explore my projects while a virtual record spins along with the music. Built with plain HTML, CSS, and JavaScript.
+**[Maple After Hours](https://maple-after-hours.vercel.app/)** · React / TypeScript  
+A pixel-art study room that follows Philippine time, with a focus clock, a private music library and a cat asleep on the monitor.
 
-Also in progress: [Mariel Found Her Mark](https://mariel-found-her-mark.vercel.app) · React / TypeScript
+[Portfolio](https://ascii-portfolio-alpha.vercel.app/) · [Source](https://github.com/Shado-Maple/ascii-portfolio)
+
